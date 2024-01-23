@@ -1,1 +1,1 @@
-Welcome to the wimm-android-app wiki!
+Welcome to the wiki!
